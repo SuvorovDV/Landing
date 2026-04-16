@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>СИНАПС 新宿 — Неон-бар · Синдзюку 2087</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Oxanium:wght@400;600;700;800&family=Share+Tech+Mono&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="cyberpunk.css">
+</head>
+<body>
+
+<canvas id="rain" aria-hidden="true"></canvas>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr__brand">
+    <span class="hdr__glyph">◆</span>
+    <span>СИНАПС</span>
+    <span class="hdr__jp">/ 神経</span>
+  </div>
+  <nav class="hdr__nav">
+    <a href="#story">// Бар</a>
+    <a href="#menu">// Меню</a>
+    <a href="#nights">// Афиша</a>
+    <a href="#book">// Бронь</a>
+  </nav>
+  <div class="hdr__meta">
+    <span id="clock">--:--:--</span>
+    <span class="hdr__dot">●</span>
+    <span>OPEN</span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero__grid">
+    <div class="hero__jp-big">新宿<br/>二〇八七</div>
+
+    <div class="hero__center">
+      <div class="hero__tagline">
+        <span class="brackets">[</span>
+        неон · саке · синтезаторы · до 05:00
+        <span class="brackets">]</span>
+      </div>
+
+      <h1 class="hero__title" data-text="СИНАПС">СИНАПС</h1>
+
+      <p class="hero__sub">
+        Бар на 34-м этаже, который нельзя найти в&nbsp;картах.
+        Только по&nbsp;QR на&nbsp;обратной стороне чека за&nbsp;рамен.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#book" class="neon-btn neon-btn--pink">
+          <span>Забронировать стол</span>
+          <i>→</i>
+        </a>
+        <a href="#nights" class="neon-btn neon-btn--cyan">
+          <span>Сегодняшний сет</span>
+          <i>▶</i>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__side">
+      <div class="info-block">
+        <p class="info-block__k">адрес</p>
+        <p class="info-block__v">Синдзюку, Кабукичо<br/>переулок без&nbsp;имени</p>
+      </div>
+      <div class="info-block">
+        <p class="info-block__k">часы</p>
+        <p class="info-block__v">22:00 → 05:00<br/>кроме вторников</p>
+      </div>
+      <div class="info-block">
+        <p class="info-block__k">дресс-код</p>
+        <p class="info-block__v">чёрное, металл,<br/>без&nbsp;лиц-ID</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__strip">
+    <span>◆ Бар № 007</span>
+    <span>◆ LAT 35.694 · LON 139.703</span>
+    <span>◆ Токио — Синдзюку</span>
+    <span>◆ 34F, дверь без&nbsp;таблички</span>
+  </div>
+</section>
+
+<section id="story" class="story">
+  <div class="story__grid">
+    <div class="story__side">
+      <p class="eyebrow">// 01 · LEGEND</p>
+      <p class="story__jp">伝説</p>
+    </div>
+
+    <div class="story__body">
+      <h2 class="h2">
+        В 2087 году&nbsp;кто-то<br/>
+        <span class="outline">впаял</span> нам<br/>
+        память — и&nbsp;забыл<br/>
+        её <em>стереть.</em>
+      </h2>
+
+      <div class="story__cols">
+        <p>Мы открыли бар в&nbsp;здании, которое официально снесли. Лифт работает только если&nbsp;нажать 34 и&nbsp;подержать палец шесть секунд. Другие этажи пустые — на&nbsp;них даже стены пахнут рекламой.</p>
+        <p>Здесь нет Wi-Fi. Здесь нет камер. Сигнал бьётся о&nbsp;фольгу в&nbsp;потолке и&nbsp;возвращается обратно — в&nbsp;лучшем случае. В&nbsp;худшем — становится музыкой.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="section-head">
+    <p class="eyebrow">// 02 · カクテル · COCKTAILS</p>
+    <h2 class="h2">Двенадцать напитков<br/><span class="outline">на&nbsp;выбор памяти.</span></h2>
+  </div>
+
+  <div class="menu__grid">
+    <article class="drink" data-reveal>
+      <div class="drink__top">
+        <span class="drink__num">001</span>
+        <span class="drink__price">¥1 800</span>
+      </div>
+      <h3>ГЛИТЧ-САКУРА</h3>
+      <p class="drink__jp">桜のバグ</p>
+      <p class="drink__desc">Саке · вишнёвый дым · соль с&nbsp;чёрным перцем. Подаётся в&nbsp;стакане, который мигает как плохой монитор.</p>
+    </article>
+
+    <article class="drink" data-reveal>
+      <div class="drink__top">
+        <span class="drink__num">002</span>
+        <span class="drink__price">¥2 200</span>
+      </div>
+      <h3>NULL POINTER</h3>
+      <p class="drink__jp">空白の指針</p>
+      <p class="drink__desc">Джин · мята · светящийся тоник. Без&nbsp;вкуса ровно восемь секунд после первого&nbsp;глотка.</p>
+    </article>
+
+    <article class="drink" data-reveal>
+      <div class="drink__top">
+        <span class="drink__num">003</span>
+        <span class="drink__price">¥2 400</span>
+      </div>
+      <h3>НЕОНОВЫЙ ДЗЕН</h3>
+      <p class="drink__jp">電光禅</p>
+      <p class="drink__desc">Мацча · ром · юдзу · жидкий азот. Медитация на&nbsp;медленный пар в&nbsp;течение минуты.</p>
+    </article>
+
+    <article class="drink" data-reveal>
+      <div class="drink__top">
+        <span class="drink__num">004</span>
+        <span class="drink__price">¥3 100</span>
+      </div>
+      <h3>404 · КРОВЬ</h3>
+      <p class="drink__jp">血のエラー</p>
+      <p class="drink__desc">Кампари · дымный виски · свекольная соль. Бариста отказывается объяснять рецепт.</p>
+    </article>
+
+    <article class="drink" data-reveal>
+      <div class="drink__top">
+        <span class="drink__num">005</span>
+        <span class="drink__price">¥1 600</span>
+      </div>
+      <h3>ХОЛОДНЫЙ 808</h3>
+      <p class="drink__jp">冷たいビート</p>
+      <p class="drink__desc">Водка · кола-сироп собственной выгонки · лёд в&nbsp;форме бас-барабана. Всегда идёт с&nbsp;басом.</p>
+    </article>
+
+    <article class="drink" data-reveal>
+      <div class="drink__top">
+        <span class="drink__num">006</span>
+        <span class="drink__price">¥2 900</span>
+      </div>
+      <h3>КОД НА&nbsp;ЯЗЫКЕ</h3>
+      <p class="drink__jp">舌のコード</p>
+      <p class="drink__desc">Абсент · лимон · крошка золота · съедобная чёрная бумага с&nbsp;строчкой C++ на&nbsp;ней.</p>
+    </article>
+  </div>
+
+  <p class="menu__note">+ 6 безалкогольных · спрашивайте в&nbsp;баре</p>
+</section>
+
+<section id="nights" class="nights">
+  <div class="section-head">
+    <p class="eyebrow">// 03 · 今夜 · AFISHA</p>
+    <h2 class="h2">Что играет<br/>на&nbsp;этой&nbsp;неделе.</h2>
+  </div>
+
+  <ul class="nights__list">
+    <li data-reveal>
+      <div class="nights__date"><span>ПТ</span><span class="nights__d">09</span><span class="nights__m">МАЙ</span></div>
+      <div class="nights__body">
+        <h3>KIRA — DARKSYNTH · LIVE</h3>
+        <p>Из Осаки, с&nbsp;одним модулярным&nbsp;синтезатором и&nbsp;плохим настроением. Начало&nbsp;в&nbsp;23:30.</p>
+      </div>
+      <div class="nights__price">¥2 500</div>
+    </li>
+    <li data-reveal>
+      <div class="nights__date"><span>СБ</span><span class="nights__d">10</span><span class="nights__m">МАЙ</span></div>
+      <div class="nights__body">
+        <h3>АЛЕКСА ТАНАКА — ВИНИЛ</h3>
+        <p>Четыре часа city pop из&nbsp;1984 и&nbsp;breakcore из&nbsp;2097. Без&nbsp;перерывов.</p>
+      </div>
+      <div class="nights__price">¥3 200</div>
+    </li>
+    <li data-reveal>
+      <div class="nights__date"><span>ВС</span><span class="nights__d">11</span><span class="nights__m">МАЙ</span></div>
+      <div class="nights__body">
+        <h3>ТИХАЯ НОЧЬ · AMBIENT</h3>
+        <p>Бар работает на&nbsp;50% громкости. Разговаривать шёпотом. Свет — только свечи.</p>
+      </div>
+      <div class="nights__price">вход свободный</div>
+    </li>
+    <li data-reveal>
+      <div class="nights__date"><span>ЧТ</span><span class="nights__d">15</span><span class="nights__m">МАЙ</span></div>
+      <div class="nights__body">
+        <h3>NO PROTOCOL — ИНДАСТРИАЛ</h3>
+        <p>Крик металла, ржавая ритм-секция, парольный вход. Пароль меняют каждый час.</p>
+      </div>
+      <div class="nights__price">¥4 000</div>
+    </li>
+  </ul>
+</section>
+
+<section class="gallery">
+  <div class="gallery__row gallery__row--a">
+    <div class="tile" style="--hue:320">СИНДЗЮКУ · 03:17</div>
+    <div class="tile" style="--hue:190">БАР · ДЫМ</div>
+    <div class="tile" style="--hue:280">ЛИФТ · 34F</div>
+    <div class="tile" style="--hue:340">NEON · CORRIDOR</div>
+    <div class="tile" style="--hue:200">スカイライン</div>
+    <div class="tile" style="--hue:310">VIP · ЗАНЯТО</div>
+  </div>
+  <div class="gallery__row gallery__row--b">
+    <div class="tile" style="--hue:200">RAIN 東京</div>
+    <div class="tile" style="--hue:340">КРОВЬ-БАР</div>
+    <div class="tile" style="--hue:190">STATIC</div>
+    <div class="tile" style="--hue:300">СВЕЧИ · 04:00</div>
+    <div class="tile" style="--hue:320">ДОЖДЬ · ГЛИТЧ</div>
+    <div class="tile" style="--hue:190">空 · БАЛКОН</div>
+  </div>
+</section>
+
+<section id="book" class="book">
+  <div class="book__inner">
+    <p class="eyebrow">// 04 · 予約 · БРОНЬ</p>
+    <h2 class="h2 book__title">
+      <span>ВОЙТИ</span>
+      <span class="outline">БЕЗ</span>
+      <span>ЛИЦА.</span>
+    </h2>
+    <p class="book__note">Мы не спрашиваем фамилию. Только имя, которым тебя зовёт лучший друг, и&nbsp;номер, который ты&nbsp;не&nbsp;отключишь в&nbsp;ближайший час.</p>
+
+    <form class="book__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='// ЗАЯВКА ЗАШИФРОВАНА ✓'; this.classList.add('is-done');">
+      <label>
+        <span>имя / ник</span>
+        <input type="text" placeholder="&gt; KIRA_77" required>
+      </label>
+      <label>
+        <span>номер</span>
+        <input type="tel" placeholder="&gt; +81 ..." required>
+      </label>
+      <label>
+        <span>гостей</span>
+        <input type="number" min="1" max="8" value="2" required>
+      </label>
+      <label>
+        <span>дата / время</span>
+        <input type="text" placeholder="&gt; 10.05 · 23:30" required>
+      </label>
+      <button type="submit">
+        <span class="book__btn-glyph">▸</span>
+        <span>ОТПРАВИТЬ ЗАШИФРОВАННО</span>
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="foot__left">
+    <p class="foot__brand">СИНАПС · 神経</p>
+    <p>Бар, которого нет в&nbsp;реестре.</p>
+  </div>
+  <div class="foot__mid">
+    <p>telegram / @sinaps_bar</p>
+    <p>контакт / через чек за&nbsp;рамен</p>
+    <p>карта / не существует</p>
+  </div>
+  <div class="foot__right">
+    <p>© 二〇八七</p>
+    <p class="blink">● СИГНАЛ СТАБИЛЕН</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="cyberpunk.js"></script>
+</body>
+</html>

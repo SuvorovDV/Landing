@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SIGNAL / MEETUP №7 — 23 мая 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="meetup.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="topbar__logo">
+    <span class="dot"></span>
+    <span>SIGNAL</span>
+    <span class="topbar__slash">/</span>
+    <span class="topbar__muted">meetup № 007</span>
+  </div>
+  <nav class="topbar__nav">
+    <a href="#about">О событии</a>
+    <a href="#speakers">Спикеры</a>
+    <a href="#schedule">Программа</a>
+    <a href="#place">Место</a>
+  </nav>
+  <a href="#register" class="topbar__cta">
+    <span>Регистрация</span>
+    <span class="topbar__cta-arrow">↗</span>
+  </a>
+</header>
+
+<section class="hero">
+  <div class="hero__video">
+    <video autoplay muted loop playsinline preload="auto" poster="">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-programming-code-on-a-computer-monitor-1739-large.mp4" type="video/mp4">
+    </video>
+    <div class="hero__video-fallback"></div>
+    <div class="hero__video-tint"></div>
+  </div>
+
+  <div class="hero__top">
+    <div class="kv"><span class="kv__k">дата</span><span class="kv__v">23.05.2026</span></div>
+    <div class="kv"><span class="kv__k">место</span><span class="kv__v">Москва · Хлебозавод №9</span></div>
+    <div class="kv"><span class="kv__k">формат</span><span class="kv__v">офлайн + трансляция</span></div>
+  </div>
+
+  <h1 class="hero__title">
+    <span class="hero__word">СИГНАЛ</span>
+    <span class="hero__word hero__word--outline">ПОЙМАН.</span>
+  </h1>
+
+  <p class="hero__sub">
+    Митап для инженеров, которые делают, а не&nbsp;рассказывают.
+    Семь докладов, один огромный зал, одна&nbsp;ночь.
+  </p>
+
+  <div class="hero__foot">
+    <a href="#register" class="big-btn">
+      <span>Забрать билет</span>
+      <svg width="28" height="28" viewBox="0 0 28 28"><path d="M6 14h16M16 8l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    </a>
+    <div class="hero__counter">
+      <span class="hero__counter-num" id="ticket-count">0</span>
+      <span class="hero__counter-label">билетов осталось<br/>из 420</span>
+    </div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker__track">
+    <span>Go</span><span>●</span><span>Rust</span><span>●</span><span>Observability</span><span>●</span><span>Kafka</span><span>●</span><span>LLM-инфра</span><span>●</span><span>eBPF</span><span>●</span><span>Postgres</span><span>●</span><span>Платформенная инженерия</span><span>●</span>
+    <span>Go</span><span>●</span><span>Rust</span><span>●</span><span>Observability</span><span>●</span><span>Kafka</span><span>●</span><span>LLM-инфра</span><span>●</span><span>eBPF</span><span>●</span><span>Postgres</span><span>●</span><span>Платформенная инженерия</span><span>●</span>
+  </div>
+</div>
+
+<section id="about" class="about">
+  <div class="about__side">
+    <p class="section__eyebrow">// 01 — о чём это</p>
+  </div>
+  <div class="about__body">
+    <p class="about__lead">
+      SIGNAL — это вечер, когда инженеры снова разговаривают
+      друг с другом <em>вживую</em>, а не через GitHub Issues.
+    </p>
+    <div class="about__cols">
+      <div>
+        <h3>Семь докладов</h3>
+        <p>По 20 минут. Без слайдов-заглушек. Без «спасибо за внимание». Только разбор того, что сломалось в проде — и как его починили.</p>
+      </div>
+      <div>
+        <h3>Одна ночь</h3>
+        <p>С 19:00 до 01:00. Кофе на входе, пицца в середине, электроника — до конца. Формат — локальная рейв-конференция.</p>
+      </div>
+      <div>
+        <h3>420 человек</h3>
+        <p>Тщательно отобранные по мотивации. Нет рекрутёров без приглашения. Нет продаж со сцены. Только инженеры.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="speakers" class="speakers">
+  <div class="section__head">
+    <p class="section__eyebrow">// 02 — спикеры</p>
+    <h2 class="section__title">Семеро, которые<br/>расскажут&nbsp;правду.</h2>
+  </div>
+
+  <div class="speakers__grid">
+    <article class="speaker" data-reveal>
+      <div class="speaker__face" style="--hue: 70deg">МК</div>
+      <h3>Марина Коростелёва</h3>
+      <p class="speaker__role">Staff Engineer, Т-Банк</p>
+      <p class="speaker__talk">«Как мы положили продакшн на четыре часа и&nbsp;что&nbsp;узнали о&nbsp;Postgres»</p>
+    </article>
+    <article class="speaker" data-reveal>
+      <div class="speaker__face" style="--hue: 200deg">ДО</div>
+      <h3>Денис Орлов</h3>
+      <p class="speaker__role">SRE Lead, Яндекс Маркет</p>
+      <p class="speaker__talk">«eBPF без&nbsp;магии: что&nbsp;происходит, когда ты&nbsp;не&nbsp;читал мануал»</p>
+    </article>
+    <article class="speaker" data-reveal>
+      <div class="speaker__face" style="--hue: 340deg">АЛ</div>
+      <h3>Анна Литвинова</h3>
+      <p class="speaker__role">Head of Platform, Авито</p>
+      <p class="speaker__talk">«400 сервисов — и&nbsp;один человек, который понимает всю схему»</p>
+    </article>
+    <article class="speaker" data-reveal>
+      <div class="speaker__face" style="--hue: 30deg">ИБ</div>
+      <h3>Илья Буров</h3>
+      <p class="speaker__role">Rust-инженер, Cloud.ru</p>
+      <p class="speaker__talk">«Почему мы выкинули Go из&nbsp;критичного пути — и&nbsp;не&nbsp;жалеем»</p>
+    </article>
+    <article class="speaker" data-reveal>
+      <div class="speaker__face" style="--hue: 160deg">ЕП</div>
+      <h3>Екатерина Пономарёва</h3>
+      <p class="speaker__role">ML-платформа, VK</p>
+      <p class="speaker__talk">«Инференс LLM дешевле в&nbsp;десять раз: честный разбор»</p>
+    </article>
+    <article class="speaker" data-reveal>
+      <div class="speaker__face" style="--hue: 260deg">ТС</div>
+      <h3>Тимур Сатаров</h3>
+      <p class="speaker__role">Principal, Positive Technologies</p>
+      <p class="speaker__talk">«Инцидент, которого не&nbsp;было в&nbsp;алертах»</p>
+    </article>
+    <article class="speaker" data-reveal>
+      <div class="speaker__face" style="--hue: 0deg">??</div>
+      <h3>Седьмой спикер</h3>
+      <p class="speaker__role">Объявим за&nbsp;неделю до&nbsp;события</p>
+      <p class="speaker__talk">Скажем честно — мы&nbsp;ещё&nbsp;уговариваем.</p>
+    </article>
+  </div>
+</section>
+
+<section id="schedule" class="schedule">
+  <div class="section__head">
+    <p class="section__eyebrow">// 03 — программа</p>
+    <h2 class="section__title">Тайминг вечера.</h2>
+  </div>
+
+  <ol class="timeline">
+    <li data-reveal><span class="t-time">19:00</span><span class="t-title">Сбор · кофе · нетворк</span><span class="t-note">зал 1</span></li>
+    <li data-reveal><span class="t-time">19:40</span><span class="t-title">Открытие</span><span class="t-note">главный зал</span></li>
+    <li data-reveal><span class="t-time">19:50</span><span class="t-title">Марина Коростелёва — Postgres</span><span class="t-note">20 мин</span></li>
+    <li data-reveal><span class="t-time">20:15</span><span class="t-title">Денис Орлов — eBPF</span><span class="t-note">20 мин</span></li>
+    <li data-reveal><span class="t-time">20:40</span><span class="t-title">Пицца-брейк</span><span class="t-note">30 мин</span></li>
+    <li data-reveal><span class="t-time">21:10</span><span class="t-title">Анна Литвинова — Платформы</span><span class="t-note">20 мин</span></li>
+    <li data-reveal><span class="t-time">21:35</span><span class="t-title">Илья Буров — Rust в&nbsp;проде</span><span class="t-note">20 мин</span></li>
+    <li data-reveal><span class="t-time">22:00</span><span class="t-title">Екатерина Пономарёва — LLM</span><span class="t-note">20 мин</span></li>
+    <li data-reveal><span class="t-time">22:25</span><span class="t-title">Тимур Сатаров — Security</span><span class="t-note">20 мин</span></li>
+    <li data-reveal><span class="t-time">22:50</span><span class="t-title">Седьмой — сюрприз</span><span class="t-note">20 мин</span></li>
+    <li data-reveal><span class="t-time">23:15</span><span class="t-title">Q&amp;A на&nbsp;сцене</span><span class="t-note">45 мин</span></li>
+    <li data-reveal><span class="t-time">00:00</span><span class="t-title">After · электроника · бар</span><span class="t-note">до 01:00</span></li>
+  </ol>
+</section>
+
+<section id="place" class="place">
+  <div class="place__text">
+    <p class="section__eyebrow">// 04 — место</p>
+    <h2 class="section__title">Хлебозавод №9.<br/><span class="muted">Зал «Булочная».</span></h2>
+    <p>Новодмитровская 1, Москва. 5 минут от&nbsp;Савёловской. Есть парковка. Есть гардероб. Есть место, чтобы&nbsp;сесть.</p>
+    <ul class="place__dots">
+      <li>↳ 420 посадочных мест</li>
+      <li>↳ Проектор 5K, звук L-Acoustics</li>
+      <li>↳ Трансляция в&nbsp;4K — ссылка придёт на&nbsp;почту</li>
+    </ul>
+  </div>
+  <div class="place__map" aria-hidden="true">
+    <div class="map-grid"></div>
+    <div class="map-pin"><span>★</span></div>
+    <div class="map-label">55.805° N<br/>37.580° E</div>
+  </div>
+</section>
+
+<section id="register" class="register">
+  <h2 class="register__title">
+    <span>Готов</span>
+    <span class="outline">поймать</span>
+    <span>сигнал?</span>
+  </h2>
+  <form class="register__form" onsubmit="event.preventDefault(); this.classList.add('is-done'); this.querySelector('button span').textContent='Заявка принята ✓';">
+    <label><span>01 — Имя</span><input type="text" placeholder="Иван Иванов" required></label>
+    <label><span>02 — Email</span><input type="email" placeholder="вы@domain.ru" required></label>
+    <label><span>03 — Компания / роль</span><input type="text" placeholder="Т-Банк, SRE" required></label>
+    <label class="wide">
+      <span>04 — Что хочешь услышать?</span>
+      <input type="text" placeholder="честный рассказ про инцидент">
+    </label>
+    <button type="submit">
+      <span>Отправить заявку</span>
+      <span class="bar"></span>
+    </button>
+  </form>
+</section>
+
+<footer class="foot">
+  <div class="foot__brand">SIGNAL</div>
+  <div class="foot__links">
+    <a href="#">Telegram</a><a href="#">YouTube</a><a href="#">Подкаст</a><a href="#">Архив №1–6</a>
+  </div>
+  <div class="foot__copy">© 2026 · организовано инженерами · для&nbsp;инженеров</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="meetup.js"></script>
+</body>
+</html>

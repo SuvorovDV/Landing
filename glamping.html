@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>АЛЯ РУС · Усолье — глэмпинг на 1 линии</title>
+  <meta name="description" content="Уединённые дома и шатры на берегу. 40 минут от Тольятти. Природа без отказа от комфорта. От 6 900 ₽/ночь." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Unbounded:wght@300;400;600;800&family=Caveat:wght@500;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="glamping.css" />
+</head>
+<body class="page">
+
+  <!-- ░░░ FIXED CHROME ░░░ -->
+  <header class="chrome" data-reveal="instant">
+    <a class="chrome__brand" href="#top">
+      <svg class="chrome__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 4 L34 32 H6 Z" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M20 12 L28 28 H12 Z" fill="currentColor"/>
+        <circle cx="20" cy="36" r="1.4" fill="currentColor"/>
+      </svg>
+      <span class="chrome__word">
+        <em>А Л Я</em><br/>Р У С
+      </span>
+    </a>
+    <nav class="chrome__nav">
+      <a href="#stay">размещение</a>
+      <a href="#atmosphere">атмосфера</a>
+      <a href="#location">локация</a>
+      <a href="#voices">отзывы</a>
+      <a href="#faq">вопросы</a>
+    </nav>
+    <a href="#book" class="chrome__cta">
+      <span>забронировать</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+    </a>
+  </header>
+
+  <!-- ░░░ FLOATING DISCLAIMER ░░░ -->
+  <aside class="popup" id="popup" hidden>
+    <button class="popup__close" aria-label="Закрыть">×</button>
+    <div class="popup__seal">
+      <svg viewBox="0 0 60 60" aria-hidden="true">
+        <circle cx="30" cy="30" r="28" fill="none" stroke="currentColor" stroke-width=".8"/>
+        <circle cx="30" cy="30" r="22" fill="none" stroke="currentColor" stroke-width=".4"/>
+        <text x="30" y="34" text-anchor="middle" font-family="Cormorant Garamond" font-size="14" font-style="italic" fill="currentColor">2026</text>
+      </svg>
+    </div>
+    <div class="popup__body">
+      <span class="popup__kicker">— важное —</span>
+      <p class="popup__title">Открыли бронирование <em>на майские</em> и&nbsp;июньские выходные.</p>
+      <p class="popup__sub">Каждый год эти даты разлетаются за&nbsp;72 часа. В&nbsp;этом году осталось <b>9 ночей</b>.</p>
+      <a href="#book" class="popup__btn">Посмотреть даты →</a>
+    </div>
+  </aside>
+
+  <!-- ░░░ § 01 — HERO ░░░ -->
+  <section class="hero" id="top">
+    <div class="hero__media" aria-hidden="true">
+      <video class="hero__video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1537905569824-f89f14cceb68?w=2200&q=80&auto=format&fit=crop">
+        <source src="https://cdn.coverr.co/videos/coverr-a-bonfire-on-a-beach-3613/1080p.mp4" type="video/mp4" />
+      </video>
+      <div class="hero__veil"></div>
+      <canvas class="hero__embers" id="embers"></canvas>
+    </div>
+
+    <div class="hero__edge hero__edge--top">
+      <span>гл&middot;эм&middot;пинг</span>
+      <span>n. 53°25′ · e. 49°23′</span>
+      <span>с&middot;осны / вода / огонь</span>
+    </div>
+
+    <div class="hero__copy">
+      <span class="hero__chapter" data-reveal>№ 01 — <em>пролог</em></span>
+
+      <h1 class="hero__title">
+        <span class="hero__line" data-reveal data-delay="80">Уединённые</span>
+        <span class="hero__line hero__line--italic" data-reveal data-delay="180">дома &amp; шатры</span>
+        <span class="hero__line" data-reveal data-delay="280">на&nbsp;<u>1&nbsp;линии</u> воды</span>
+      </h1>
+
+      <div class="hero__meta" data-reveal data-delay="420">
+        <p class="hero__where">
+          <b>Глэмпинг АЛЯ&nbsp;РУС · Усолье.</b><br/>
+          Природа без отказа от&nbsp;комфорта.
+        </p>
+        <ul class="hero__dist">
+          <li><i>40&prime;</i> Тольятти</li>
+          <li><i>2 ч</i> Самара</li>
+          <li><i>2 ч</i> Ульяновск</li>
+        </ul>
+      </div>
+
+      <div class="hero__cta" data-reveal data-delay="540">
+        <a class="btn btn--solid" href="#book">
+          <span>забронировать</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#stay">проверить даты</a>
+        <span class="hero__price">от&nbsp;<b>6&nbsp;900&nbsp;₽</b>&nbsp;/&nbsp;ночь</span>
+      </div>
+
+      <ul class="hero__triggers" data-reveal data-delay="640">
+        <li><span>•</span> осталось <b>3 домика</b> на ближайшие выходные</li>
+        <li><span>•</span> можно с&nbsp;животными</li>
+        <li><span>•</span> заселение без ресепшена</li>
+      </ul>
+
+      <div class="hero__seal" aria-label="Хорошее место — Яндекс">
+        <svg viewBox="0 0 80 80" aria-hidden="true">
+          <circle cx="40" cy="40" r="38" fill="none" stroke="currentColor" stroke-width=".8"/>
+          <path id="seal-path" d="M 40 40 m -30 0 a 30 30 0 1 1 60 0 a 30 30 0 1 1 -60 0" fill="none"/>
+          <text font-family="Unbounded" font-size="6.5" letter-spacing="2" fill="currentColor">
+            <textPath href="#seal-path">ХОРОШЕЕ МЕСТО · ЯНДЕКС · 2024 / 2025 · ХОРОШЕЕ МЕСТО · </textPath>
+          </text>
+          <path d="M40 28 l4 8 8 1 -6 6 2 8 -8 -4 -8 4 2 -8 -6 -6 8 -1z" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+
+    <a href="#advantages" class="hero__scroll" aria-label="Скролл вниз">
+      <span>прокрутите</span>
+      <svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+    </a>
+  </section>
+
+  <!-- ░░░ MARQUEE ░░░ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>сосны &nbsp;✦&nbsp; вода &nbsp;✦&nbsp; огонь &nbsp;✦&nbsp; тишина &nbsp;✦&nbsp; баня&nbsp;на&nbsp;дровах &nbsp;✦&nbsp; рассветы &nbsp;✦&nbsp; чан &nbsp;✦&nbsp; SUP &nbsp;✦&nbsp; костёр &nbsp;✦&nbsp;</span>
+      <span>сосны &nbsp;✦&nbsp; вода &nbsp;✦&nbsp; огонь &nbsp;✦&nbsp; тишина &nbsp;✦&nbsp; баня&nbsp;на&nbsp;дровах &nbsp;✦&nbsp; рассветы &nbsp;✦&nbsp; чан &nbsp;✦&nbsp; SUP &nbsp;✦&nbsp; костёр &nbsp;✦&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ░░░ § 02 — ADVANTAGES ░░░ -->
+  <section class="adv" id="advantages">
+    <header class="sec__head">
+      <span class="sec__num" data-reveal>№ 02</span>
+      <h2 class="sec__title" data-reveal>
+        Шесть причин <em>остаться</em><br/>
+        ещё на одну ночь.
+      </h2>
+      <p class="sec__lede" data-reveal>Мы собрали глэмпинг для тех, кто устал выбирать между «природой» и «комфортом». Здесь не нужно выбирать.</p>
+    </header>
+
+    <ul class="adv__grid">
+      <li class="adv__card adv__card--tall" data-reveal>
+        <span class="adv__num">01</span>
+        <svg class="adv__ico" viewBox="0 0 64 64"><path d="M32 6 L20 30 H28 L18 56 H46 L36 30 H44 Z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M32 56 v6" stroke="currentColor" stroke-width="1.4"/></svg>
+        <h3>Полное<br/>уединение</h3>
+        <p>Между домиками — десятки метров леса. Не услышите соседей, даже если очень захотите.</p>
+      </li>
+      <li class="adv__card" data-reveal data-delay="80">
+        <span class="adv__num">02</span>
+        <svg class="adv__ico" viewBox="0 0 64 64"><path d="M32 10 c-4 6 -10 10 -10 18 a10 10 0 0 0 20 0 c0 -8 -6 -12 -10 -18z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M14 50 h36 M16 56 h32" stroke="currentColor" stroke-width="1.4"/></svg>
+        <h3>Баня&nbsp;и&nbsp;чан<br/>на дровах</h3>
+        <p>Финская парная и купель под открытым небом — топим под вас.</p>
+      </li>
+      <li class="adv__card" data-reveal data-delay="160">
+        <span class="adv__num">03</span>
+        <svg class="adv__ico" viewBox="0 0 64 64"><rect x="10" y="22" width="44" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10 32 h44 M22 22 v-6 a4 4 0 0 1 4 -4 h12 a4 4 0 0 1 4 4 v6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M14 44 v6 M50 44 v6" stroke="currentColor" stroke-width="1.4"/></svg>
+        <h3>Комфорт<br/>отеля 4★</h3>
+        <p>Тёплые полы, ортопедический матрас, полноценный душ.</p>
+      </li>
+      <li class="adv__card adv__card--accent" data-reveal data-delay="240">
+        <span class="adv__num">04</span>
+        <svg class="adv__ico" viewBox="0 0 64 64"><circle cx="32" cy="34" r="14" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M22 22 l-4 -4 M42 22 l4 -4 M32 14 v-4" stroke="currentColor" stroke-width="1.4"/><path d="M26 32 q6 6 12 0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        <h3>Завтрак<br/>и&nbsp;своя кухня</h3>
+        <p>Горячий завтрак приносим к&nbsp;двери. Хотите готовить сами — есть всё.</p>
+      </li>
+      <li class="adv__card" data-reveal data-delay="320">
+        <span class="adv__num">05</span>
+        <svg class="adv__ico" viewBox="0 0 64 64"><path d="M16 44 c0 -10 6 -16 12 -16 c4 0 6 2 8 6 c2 -4 6 -6 10 -4 c6 2 8 8 6 14" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="22" cy="50" r="3" fill="currentColor"/><circle cx="46" cy="50" r="3" fill="currentColor"/><path d="M28 30 c-2 -4 0 -10 6 -10 s8 6 6 10" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        <h3>Можно<br/>с питомцами</h3>
+        <p>Без доплат и оговорок. Миска и плед — на месте.</p>
+      </li>
+      <li class="adv__card adv__card--wide" data-reveal data-delay="400">
+        <span class="adv__num">06</span>
+        <svg class="adv__ico" viewBox="0 0 64 64"><path d="M8 44 h48 M14 44 v-8 h36 v8 M20 36 l4 -10 h16 l4 10" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="22" cy="48" r="3" fill="currentColor"/><circle cx="42" cy="48" r="3" fill="currentColor"/></svg>
+        <h3>Удобный подъезд</h3>
+        <p>Дорога асфальтирована до&nbsp;ворот — доедете на&nbsp;любом авто, в&nbsp;любую погоду.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ░░░ § 03 — ABOUT + MAP + TOUR ░░░ -->
+  <section class="about" id="about">
+    <header class="sec__head sec__head--split">
+      <div>
+        <span class="sec__num" data-reveal>№ 03</span>
+        <h2 class="sec__title" data-reveal>Место, где&nbsp;<em>тишину</em><br/>можно потрогать рукой.</h2>
+      </div>
+      <p class="sec__lede" data-reveal>Глэмпинг стоит на&nbsp;высоком берегу Усольского залива — между сосновым бором и&nbsp;водой. На&nbsp;территории 12&nbsp;домов и&nbsp;шатров, общая баня, кухня-веранда, причал, костровая.</p>
+    </header>
+
+    <div class="about__grid">
+      <figure class="about__photo about__photo--a" data-reveal>
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1400&q=80&auto=format&fit=crop" alt="Берёзовая роща на рассвете" loading="lazy" />
+        <figcaption>I. Сосновый берег</figcaption>
+      </figure>
+
+      <div class="about__map" data-reveal data-delay="100">
+        <span class="about__label">— карта территории —</span>
+        <svg viewBox="0 0 400 280" class="map" aria-label="Карта глэмпинга">
+          <defs>
+            <pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse">
+              <circle cx="1" cy="1" r="0.4" fill="rgba(31,42,27,.18)"/>
+            </pattern>
+          </defs>
+          <rect width="400" height="280" fill="url(#paper)"/>
+          <path d="M0 200 Q 100 140 200 180 T 400 140 L 400 280 L 0 280 Z" fill="rgba(74,90,56,.22)"/>
+          <path d="M0 200 Q 100 140 200 180 T 400 140" stroke="#4A5A38" stroke-width="1.2" fill="none"/>
+          <text x="40" y="240" font-family="Caveat" font-size="18" fill="#4A5A38">Усольский залив</text>
+
+          <!-- pines -->
+          <g fill="#1F2A1B">
+            <path d="M70 120 l-6 14 h12z M70 110 l-5 12 h10z"/>
+            <path d="M120 90 l-6 14 h12z"/>
+            <path d="M310 80 l-6 14 h12z M280 110 l-6 14 h12z M340 130 l-6 14 h12z"/>
+          </g>
+
+          <!-- cabins -->
+          <g class="map__pins">
+            <g><rect x="100" y="120" width="14" height="10" fill="#C2542A"/><path d="M99 120 l8 -6 8 6" stroke="#1F2A1B" fill="none" stroke-width="1"/><text x="118" y="128" font-family="Unbounded" font-size="6" fill="#1F2A1B">A1</text></g>
+            <g><rect x="150" y="135" width="14" height="10" fill="#C2542A"/><path d="M149 135 l8 -6 8 6" stroke="#1F2A1B" fill="none" stroke-width="1"/><text x="168" y="143" font-family="Unbounded" font-size="6" fill="#1F2A1B">A2</text></g>
+            <g><rect x="195" y="120" width="14" height="10" fill="#C2542A"/><path d="M194 120 l8 -6 8 6" stroke="#1F2A1B" fill="none" stroke-width="1"/><text x="213" y="128" font-family="Unbounded" font-size="6" fill="#1F2A1B">A3</text></g>
+            <g><circle cx="250" cy="135" r="7" fill="none" stroke="#1F2A1B" stroke-width="1.2"/><path d="M250 128 v14 M243 135 h14" stroke="#1F2A1B" stroke-width="1"/><text x="263" y="138" font-family="Unbounded" font-size="6" fill="#1F2A1B">шатёр</text></g>
+            <g><path d="M310 145 q4 -10 8 0 q-4 6 -8 0z" fill="#C2542A"/><text x="322" y="148" font-family="Unbounded" font-size="6" fill="#1F2A1B">баня</text></g>
+            <g><circle cx="180" cy="200" r="3" fill="#1F2A1B"/><circle cx="180" cy="200" r="6" fill="none" stroke="#1F2A1B" stroke-width=".6"/><text x="190" y="203" font-family="Unbounded" font-size="6" fill="#1F2A1B">костровая</text></g>
+            <g><path d="M260 195 l8 -4 8 4 -8 4z" fill="#1F2A1B"/><text x="280" y="200" font-family="Unbounded" font-size="6" fill="#1F2A1B">причал</text></g>
+          </g>
+
+          <!-- compass -->
+          <g transform="translate(360 30)">
+            <circle r="14" fill="none" stroke="#1F2A1B" stroke-width=".8"/>
+            <path d="M0 -12 L3 0 L0 12 L-3 0Z" fill="#1F2A1B"/>
+            <text y="-18" text-anchor="middle" font-family="Unbounded" font-size="6" fill="#1F2A1B">С</text>
+          </g>
+        </svg>
+      </div>
+
+      <figure class="about__photo about__photo--b" data-reveal data-delay="200">
+        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&q=80&auto=format&fit=crop" alt="Деревянный домик в лесу" loading="lazy" />
+        <figcaption>II. Дом на сваях</figcaption>
+      </figure>
+
+      <a class="about__tour" href="#" data-reveal data-delay="280">
+        <div class="about__tour-bg">
+          <img src="https://images.unsplash.com/photo-1475738197357-e2dca57b9eb1?w=1400&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+        </div>
+        <span class="about__tour-play">
+          <svg viewBox="0 0 60 60" aria-hidden="true">
+            <circle cx="30" cy="30" r="29" fill="none" stroke="currentColor" stroke-width=".8"/>
+            <path d="M24 20 L42 30 L24 40 Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="about__tour-cap">
+          <em>видео-тур</em><br/>
+          4 минуты прогулки <br/>
+          по&nbsp;территории
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ░░░ § 04 — STAY OPTIONS ░░░ -->
+  <section class="stay" id="stay">
+    <header class="sec__head sec__head--split">
+      <div>
+        <span class="sec__num" data-reveal>№ 04</span>
+        <h2 class="sec__title" data-reveal>Выберите <em>формат</em><br/>отдыха.</h2>
+      </div>
+      <a href="#" class="sec__more" data-reveal>
+        <span>все дома и шатры</span>
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+      </a>
+    </header>
+
+    <ol class="stay__list">
+      <li class="stay__item" data-reveal>
+        <div class="stay__index">A.01</div>
+        <figure class="stay__photo">
+          <img src="https://images.unsplash.com/photo-1537905569824-f89f14cceb68?w=1400&q=80&auto=format&fit=crop" alt="Шатёр с панорамным окном" loading="lazy" />
+        </figure>
+        <div class="stay__info">
+          <h3 class="stay__name">Шатёр <em>«Берег»</em></h3>
+          <p class="stay__desc">Палатка-сафари 24&nbsp;м² с&nbsp;панорамным окном на&nbsp;воду. Терраса с&nbsp;двумя креслами и&nbsp;кальянным столиком.</p>
+          <ul class="stay__specs">
+            <li>до 2 гостей</li><li>панорамное окно</li><li>душ / WC</li><li>веранда 12 м²</li>
+          </ul>
+          <div class="stay__bottom">
+            <span class="stay__price">от <b>6&nbsp;900&nbsp;₽</b><i>/ночь</i></span>
+            <div class="stay__btns">
+              <a class="btn btn--mini" href="#">подробнее</a>
+              <a class="btn btn--mini btn--solid" href="#book">забронировать</a>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="stay__item stay__item--rev" data-reveal>
+        <div class="stay__index">A.02</div>
+        <figure class="stay__photo">
+          <img src="https://images.unsplash.com/photo-1518732714860-b62714ce0c59?w=1400&q=80&auto=format&fit=crop" alt="Дом А-фрейм" loading="lazy" />
+        </figure>
+        <div class="stay__info">
+          <h3 class="stay__name">A-фрейм <em>«Сосна»</em></h3>
+          <p class="stay__desc">Двухэтажный А-каркас 36&nbsp;м² с&nbsp;камином и&nbsp;спальней-мезонином. Идеален для пары и&nbsp;ребёнка.</p>
+          <ul class="stay__specs">
+            <li>до 3 гостей</li><li>камин</li><li>тёплый пол</li><li>кухня</li>
+          </ul>
+          <div class="stay__bottom">
+            <span class="stay__price">от <b>9&nbsp;400&nbsp;₽</b><i>/ночь</i></span>
+            <div class="stay__btns">
+              <a class="btn btn--mini" href="#">подробнее</a>
+              <a class="btn btn--mini btn--solid" href="#book">забронировать</a>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="stay__item" data-reveal>
+        <div class="stay__index">A.03</div>
+        <figure class="stay__photo">
+          <img src="https://images.unsplash.com/photo-1610527003928-47afd7d2bf25?w=1400&q=80&auto=format&fit=crop" alt="Барн-хаус" loading="lazy" />
+        </figure>
+        <div class="stay__info">
+          <h3 class="stay__name">Барн <em>«Усолье»</em></h3>
+          <p class="stay__desc">Барн-хаус 54&nbsp;м² с&nbsp;собственной баней и&nbsp;террасой над&nbsp;водой. Для компании или семьи с&nbsp;детьми.</p>
+          <ul class="stay__specs">
+            <li>до 5 гостей</li><li>своя баня</li><li>2 спальни</li><li>гриль</li>
+          </ul>
+          <div class="stay__bottom">
+            <span class="stay__price">от <b>14&nbsp;200&nbsp;₽</b><i>/ночь</i></span>
+            <div class="stay__btns">
+              <a class="btn btn--mini" href="#">подробнее</a>
+              <a class="btn btn--mini btn--solid" href="#book">забронировать</a>
+            </div>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ░░░ § 05 — INSIDE ░░░ -->
+  <section class="inside">
+    <header class="sec__head sec__head--center">
+      <span class="sec__num" data-reveal>№ 05</span>
+      <h2 class="sec__title" data-reveal>Комфорт, <em>к&nbsp;которому</em><br/>вы привыкли.</h2>
+    </header>
+
+    <div class="inside__grid">
+      <figure class="inside__cell inside__cell--lg" data-reveal>
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1400&q=80&auto=format&fit=crop" alt="Кровать" loading="lazy"/>
+        <figcaption><b>I.</b> Удобная кровать <br/>с&nbsp;ортопедическим матрасом</figcaption>
+      </figure>
+      <figure class="inside__cell" data-reveal data-delay="80">
+        <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=900&q=80&auto=format&fit=crop" alt="Ванная" loading="lazy"/>
+        <figcaption><b>II.</b> Полноценный душ &amp; туалет</figcaption>
+      </figure>
+      <figure class="inside__cell" data-reveal data-delay="160">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80&auto=format&fit=crop" alt="Кухня" loading="lazy"/>
+        <figcaption><b>III.</b> Кухня — всё для готовки</figcaption>
+      </figure>
+      <figure class="inside__cell inside__cell--tall" data-reveal data-delay="240">
+        <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?w=900&q=80&auto=format&fit=crop" alt="Камин" loading="lazy"/>
+        <figcaption><b>IV.</b> Тёплые полы и&nbsp;камин</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ░░░ § 06 — ATMOSPHERE ░░░ -->
+  <section class="atmo" id="atmosphere">
+    <header class="sec__head">
+      <span class="sec__num" data-reveal>№ 06</span>
+      <h2 class="sec__title" data-reveal>Три <em>сценария</em>,<br/>один глэмпинг.</h2>
+    </header>
+
+    <div class="atmo__deck">
+      <article class="atmo__card" data-reveal>
+        <div class="atmo__bg" style="background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1400&q=80&auto=format&fit=crop')"></div>
+        <div class="atmo__veil"></div>
+        <div class="atmo__inner">
+          <span class="atmo__tag">/ сценарий I</span>
+          <h3 class="atmo__h">Для <em>двоих</em></h3>
+          <p>Романтика, тишина, закаты. Шампанское и&nbsp;завтрак в&nbsp;шатре, баня вдвоём, плед на&nbsp;двоих.</p>
+          <a href="#" class="atmo__link">подобрать дом →</a>
+        </div>
+      </article>
+
+      <article class="atmo__card" data-reveal data-delay="100">
+        <div class="atmo__bg" style="background-image:url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1400&q=80&auto=format&fit=crop')"></div>
+        <div class="atmo__veil"></div>
+        <div class="atmo__inner">
+          <span class="atmo__tag">/ сценарий II</span>
+          <h3 class="atmo__h"><em>Перезагрузка</em></h3>
+          <p>Тишина, природа, отключение от&nbsp;города. Книги, йога на&nbsp;террасе, чай у&nbsp;воды.</p>
+          <a href="#" class="atmo__link">собрать ретрит →</a>
+        </div>
+      </article>
+
+      <article class="atmo__card" data-reveal data-delay="200">
+        <div class="atmo__bg" style="background-image:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1400&q=80&auto=format&fit=crop')"></div>
+        <div class="atmo__veil"></div>
+        <div class="atmo__inner">
+          <span class="atmo__tag">/ сценарий III</span>
+          <h3 class="atmo__h">С <em>друзьями</em></h3>
+          <p>Вечера у&nbsp;костра, баня и&nbsp;чан, гитара, гриль. До&nbsp;12&nbsp;человек на&nbsp;общей поляне.</p>
+          <a href="#" class="atmo__link">снять весь барн →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ░░░ § 07 — GIFT ░░░ -->
+  <section class="gift">
+    <div class="gift__card" data-reveal>
+      <div class="gift__left">
+        <span class="sec__num">№ 07</span>
+        <h2 class="gift__title">Подарите <em>две&nbsp;ночи</em><br/>в&nbsp;сосновом лесу.</h2>
+        <p class="gift__sub">Сертификат на&nbsp;любую сумму. Печатный конверт с&nbsp;сургучной печатью или PDF&nbsp;на&nbsp;почту.</p>
+        <div class="gift__btns">
+          <a class="btn btn--solid btn--cream" href="#">оформить сертификат</a>
+          <a class="btn btn--ghost btn--cream" href="#">условия</a>
+        </div>
+      </div>
+      <div class="gift__right" aria-hidden="true">
+        <div class="gift__envelope">
+          <div class="gift__seal">
+            <svg viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="34" fill="currentColor"/>
+              <path d="M40 22 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1z" fill="rgba(255,255,255,.18)"/>
+              <text x="40" y="44" text-anchor="middle" font-family="Cormorant Garamond" font-size="9" font-style="italic" fill="#FAF6EC">A.R.</text>
+            </svg>
+          </div>
+          <div class="gift__lines"></div>
+          <span class="gift__addr">для&nbsp;<em>того, кому давно пора&nbsp;выдохнуть</em></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ § 08 — ACTIVITIES ░░░ -->
+  <section class="acts">
+    <header class="sec__head sec__head--split">
+      <div>
+        <span class="sec__num" data-reveal>№ 08</span>
+        <h2 class="sec__title" data-reveal>Чем <em>заняться</em><br/>на&nbsp;территории.</h2>
+      </div>
+      <p class="sec__lede" data-reveal>Шесть постоянных активностей и&nbsp;десяток сезонных. Утром — SUP по&nbsp;штилевой воде, ночью — кино под звёздами.</p>
+    </header>
+
+    <ul class="acts__list">
+      <li data-reveal><i>i.</i><span>баня&nbsp;/&nbsp;чан на&nbsp;дровах</span><b>круглый год</b></li>
+      <li data-reveal data-delay="60"><i>ii.</i><span>прогулки по&nbsp;сосновому бору</span><b>круглый год</b></li>
+      <li data-reveal data-delay="120"><i>iii.</i><span>костёр и&nbsp;маршмеллоу</span><b>круглый год</b></li>
+      <li data-reveal data-delay="180"><i>iv.</i><span>кино под открытым небом</span><b>май&nbsp;— сентябрь</b></li>
+      <li data-reveal data-delay="240"><i>v.</i><span>SUP, лодки, рыбалка</span><b>май&nbsp;— октябрь</b></li>
+      <li data-reveal data-delay="300"><i>vi.</i><span>снегоходы и&nbsp;ватрушки</span><b>декабрь&nbsp;— март</b></li>
+    </ul>
+  </section>
+
+  <!-- ░░░ § 09 — LOCATION ░░░ -->
+  <section class="loc" id="location">
+    <div class="loc__head">
+      <span class="sec__num" data-reveal>№ 09</span>
+      <h2 class="sec__title sec__title--xl" data-reveal>
+        <span class="loc__big" data-reveal>40 мин</span> <small>от&nbsp;Тольятти</small><br/>
+        <span class="loc__big" data-reveal data-delay="100">2 часа</span> <small>от&nbsp;Самары</small><br/>
+        <span class="loc__big" data-reveal data-delay="200">2 часа</span> <small>от&nbsp;Ульяновска</small>
+      </h2>
+    </div>
+
+    <div class="loc__body">
+      <div class="loc__map" data-reveal>
+        <svg viewBox="0 0 600 360" aria-label="Схема дороги">
+          <defs>
+            <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(31,42,27,.06)" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="600" height="360" fill="url(#grid)"/>
+          <path d="M40 320 Q 200 280 280 220 T 520 80" stroke="#1F2A1B" stroke-width="2" fill="none" stroke-dasharray="4 6"/>
+          <circle cx="40" cy="320" r="6" fill="#1F2A1B"/>
+          <text x="50" y="324" font-family="Unbounded" font-size="11" fill="#1F2A1B">Тольятти</text>
+          <circle cx="280" cy="220" r="4" fill="#4A5A38"/>
+          <text x="290" y="223" font-family="Unbounded" font-size="9" fill="#4A5A38">М-5</text>
+          <g transform="translate(520 80)">
+            <circle r="10" fill="#C2542A"/>
+            <circle r="22" fill="none" stroke="#C2542A" stroke-width="1" stroke-dasharray="2 4"/>
+            <text x="-6" y="-30" font-family="Caveat" font-size="22" fill="#1F2A1B">мы здесь</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="loc__info">
+        <div class="loc__row" data-reveal>
+          <span class="loc__k">Как доехать</span>
+          <span class="loc__v">М-5 → поворот на&nbsp;Усолье → 4 км по&nbsp;посёлку → ворота с&nbsp;вензелем «А.Р.»</span>
+        </div>
+        <div class="loc__row" data-reveal data-delay="80">
+          <span class="loc__k">Парковка</span>
+          <span class="loc__v">бесплатно, на&nbsp;территории, до&nbsp;14&nbsp;мест</span>
+        </div>
+        <div class="loc__row" data-reveal data-delay="160">
+          <span class="loc__k">Дорога</span>
+          <span class="loc__v">полностью асфальтирована — доедете на&nbsp;любом авто, в&nbsp;любую погоду</span>
+        </div>
+        <div class="loc__row" data-reveal data-delay="240">
+          <span class="loc__k">Координаты</span>
+          <span class="loc__v">53°25′01″ N · 49°23′44″ E</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ § 10 — VOICES ░░░ -->
+  <section class="voices" id="voices">
+    <header class="sec__head sec__head--split">
+      <div>
+        <span class="sec__num" data-reveal>№ 10</span>
+        <h2 class="sec__title" data-reveal>Что говорят<br/><em>наши гости</em>.</h2>
+      </div>
+      <div class="voices__rates" data-reveal>
+        <div><b>4.97</b><span>Яндекс</span></div>
+        <div><b>5.0</b><span>2ГИС</span></div>
+        <div><b>9.8</b><span>Островок</span></div>
+      </div>
+    </header>
+
+    <div class="voices__wall">
+      <blockquote class="voices__q voices__q--big" data-reveal>
+        <p>«Это лучшие <em>две ночи</em> за&nbsp;последние пять лет. Тишина такая, что слышно собственные мысли — и&nbsp;это, оказывается, прекрасно.»</p>
+        <footer><span>— Анна К.</span><i>Самара · сентябрь&nbsp;2025</i></footer>
+      </blockquote>
+
+      <blockquote class="voices__q" data-reveal data-delay="80">
+        <p>«Приехали с&nbsp;собакой, переживали — зря. Чувствовали себя как дома, только дом стоит в&nbsp;лесу.»</p>
+        <footer><span>— Михаил &amp; Лиса</span><i>Тольятти</i></footer>
+      </blockquote>
+
+      <blockquote class="voices__q" data-reveal data-delay="160">
+        <p>«Чан под звёздами и&nbsp;завтрак с&nbsp;видом на&nbsp;воду — вот и&nbsp;вся медитация, оказывается.»</p>
+        <footer><span>— Ольга</span><i>Ульяновск</i></footer>
+      </blockquote>
+
+      <figure class="voices__shot voices__shot--a" data-reveal data-delay="200">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy"/>
+        <figcaption>★ ★ ★ ★ ★ &nbsp;на&nbsp;ЯП</figcaption>
+      </figure>
+      <figure class="voices__shot voices__shot--b" data-reveal data-delay="280">
+        <img src="https://images.unsplash.com/photo-1499363536502-87642509e31b?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy"/>
+        <figcaption>★ ★ ★ ★ ★ &nbsp;на&nbsp;Островке</figcaption>
+      </figure>
+
+      <div class="voices__seal" data-reveal data-delay="320">
+        <svg viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="60" cy="60" r="46" fill="none" stroke="currentColor" stroke-width=".5"/>
+          <path id="seal2" d="M 60 60 m -40 0 a 40 40 0 1 1 80 0 a 40 40 0 1 1 -80 0" fill="none"/>
+          <text font-family="Unbounded" font-size="6.5" letter-spacing="3" fill="currentColor">
+            <textPath href="#seal2">ХОРОШЕЕ МЕСТО · ЯНДЕКС · 2024 · 2025 · </textPath>
+          </text>
+          <path d="M60 42 l5 11 12 1 -9 9 3 12 -11 -6 -11 6 3 -12 -9 -9 12 -1z" fill="currentColor"/>
+        </svg>
+        <p>достижение<br/><em>«хорошее место»</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ § 11 — PRESS ░░░ -->
+  <section class="press">
+    <header class="sec__head sec__head--center">
+      <span class="sec__num" data-reveal>№ 11</span>
+      <h2 class="sec__title" data-reveal>О нас <em>пишут</em>.</h2>
+    </header>
+    <div class="press__row">
+      <a href="#" data-reveal>AFISHA</a>
+      <a href="#" data-reveal data-delay="60"><em>The Village</em></a>
+      <a href="#" data-reveal data-delay="120">КоммерсантЪ&nbsp;weekend</a>
+      <a href="#" data-reveal data-delay="180"><em>Localway</em></a>
+      <a href="#" data-reveal data-delay="240">RUSSPASS</a>
+      <a href="#" data-reveal data-delay="300"><em>Самкульт</em></a>
+    </div>
+  </section>
+
+  <!-- ░░░ § 12 — NEWS ░░░ -->
+  <section class="news">
+    <header class="sec__head sec__head--split">
+      <div>
+        <span class="sec__num" data-reveal>№ 12</span>
+        <h2 class="sec__title" data-reveal>Новости и&nbsp;<em>события</em>.</h2>
+      </div>
+    </header>
+    <ul class="news__list">
+      <li data-reveal>
+        <span class="news__date">12.05<i>26</i></span>
+        <h3>Open-air кино: «Лето»</h3>
+        <p>Большой экран на&nbsp;поляне, плед, попкорн, вино, начало в&nbsp;22:00.</p>
+        <a href="#">подробнее →</a>
+      </li>
+      <li data-reveal data-delay="80">
+        <span class="news__date">22.05<i>26</i></span>
+        <h3>Банный ритуал с&nbsp;парильщиком</h3>
+        <p>Веники, травяные настои, контрастные процедуры. 4&nbsp;места.</p>
+        <a href="#">подробнее →</a>
+      </li>
+      <li data-reveal data-delay="160">
+        <span class="news__date">15.06<i>26</i></span>
+        <h3>SUP-завтрак на&nbsp;рассвете</h3>
+        <p>Выходим в&nbsp;5:30, доски и&nbsp;термосы&nbsp;— наши.</p>
+        <a href="#">подробнее →</a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ░░░ § 13 — STEPS ░░░ -->
+  <section class="steps">
+    <header class="sec__head sec__head--center">
+      <span class="sec__num" data-reveal>№ 13</span>
+      <h2 class="sec__title" data-reveal>Как проходит <em>отдых</em>.<br/>Всё просто.</h2>
+    </header>
+    <ol class="steps__list">
+      <li data-reveal><b>01</b><h3>Выбираете даты</h3><p>Свободные ночи&nbsp;— онлайн в&nbsp;календаре.</p></li>
+      <li data-reveal data-delay="80"><b>02</b><h3>Бронируете онлайн</h3><p>Без звонков и&nbsp;переписки. Карта или СБП.</p></li>
+      <li data-reveal data-delay="160"><b>03</b><h3>Получаете инструкции</h3><p>SMS&nbsp;с&nbsp;кодом ворот, маршрутом и&nbsp;контактами.</p></li>
+      <li data-reveal data-delay="240"><b>04</b><h3>Заселяетесь</h3><p>Без ресепшена. Ключ — в&nbsp;замке-сейфе у&nbsp;двери.</p></li>
+      <li data-reveal data-delay="320"><b>05</b><h3>Отдыхаете</h3><p>Мы&nbsp;рядом, если что&nbsp;— в&nbsp;Telegram. Если нет&nbsp;— нас&nbsp;нет.</p></li>
+    </ol>
+  </section>
+
+  <!-- ░░░ § 14 — FAQ ░░░ -->
+  <section class="faq" id="faq">
+    <header class="sec__head sec__head--split">
+      <div>
+        <span class="sec__num" data-reveal>№ 14</span>
+        <h2 class="sec__title" data-reveal>Частые <em>вопросы</em>.</h2>
+      </div>
+      <p class="sec__lede" data-reveal>Не нашли ответа — напишите в&nbsp;Telegram, отвечаем за&nbsp;5&nbsp;минут.</p>
+    </header>
+
+    <div class="faq__list">
+      <details data-reveal><summary><span>—</span> Не&nbsp;холодно ли зимой?<i>+</i></summary><p>В&nbsp;домах автономное отопление и&nbsp;тёплые полы. Внутри +24&nbsp;°C, даже когда снаружи −25.</p></details>
+      <details data-reveal data-delay="60"><summary><span>—</span> Можно ли с&nbsp;детьми?<i>+</i></summary><p>Можно с&nbsp;любого возраста. На&nbsp;территории есть детская поляна, лодки с&nbsp;жилетами, аптечка.</p></details>
+      <details data-reveal data-delay="120"><summary><span>—</span> Есть ли еда?<i>+</i></summary><p>Завтрак включён в&nbsp;стоимость. Обеды и&nbsp;ужины — на&nbsp;заказ или готовите сами на&nbsp;своей кухне.</p></details>
+      <details data-reveal data-delay="180"><summary><span>—</span> Можно с&nbsp;животными?<i>+</i></summary><p>Да, без доплат. Просим только не&nbsp;оставлять питомца одного в&nbsp;домике.</p></details>
+      <details data-reveal data-delay="240"><summary><span>—</span> Есть ли интернет?<i>+</i></summary><p>Wi-Fi на&nbsp;всей территории. Но&nbsp;вы&nbsp;же&nbsp;не&nbsp;за&nbsp;этим приехали, верно?</p></details>
+    </div>
+  </section>
+
+  <!-- ░░░ § 15 — RULES ░░░ -->
+  <section class="rules">
+    <header class="sec__head">
+      <span class="sec__num" data-reveal>№ 15</span>
+      <h2 class="sec__title" data-reveal>Наши <em>правила</em>.</h2>
+    </header>
+    <ul class="rules__list">
+      <li data-reveal><b>тишина</b> с&nbsp;23:00 до&nbsp;08:00 — это главное условие нашего глэмпинга</li>
+      <li data-reveal data-delay="60"><b>огонь</b> — только в&nbsp;отведённых местах: костровая и&nbsp;мангалы у&nbsp;домов</li>
+      <li data-reveal data-delay="120"><b>лес</b> мы&nbsp;бережём вместе&nbsp;— мусор уносим, ничего не&nbsp;ломаем</li>
+      <li data-reveal data-delay="180"><b>гости</b> — рады, но&nbsp;не&nbsp;остаются на&nbsp;ночь без&nbsp;брони</li>
+      <li data-reveal data-delay="240"><b>отмена</b> — бесплатно за&nbsp;7&nbsp;дней, потом 50%</li>
+    </ul>
+  </section>
+
+  <!-- ░░░ § 16 — BOOK ░░░ -->
+  <section class="book" id="book">
+    <div class="book__bg" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=2000&q=80&auto=format&fit=crop" alt=""/>
+    </div>
+    <div class="book__inner">
+      <span class="sec__num sec__num--light" data-reveal>№ 16</span>
+      <h2 class="book__title" data-reveal>Ближайшие выходные <em>почти&nbsp;заняты</em>.</h2>
+      <p class="book__sub" data-reveal>Осталось <b>2 свободных домика</b> и&nbsp;1&nbsp;шатёр.<br/>Сейчас календарь обновляется каждые 6&nbsp;минут.</p>
+
+      <form class="book__form" data-reveal onsubmit="event.preventDefault();this.classList.add('is-sent');">
+        <label>
+          <span>заезд</span>
+          <input type="date" required />
+        </label>
+        <label>
+          <span>выезд</span>
+          <input type="date" required />
+        </label>
+        <label>
+          <span>гостей</span>
+          <select>
+            <option>2</option><option>3</option><option>4</option><option>5+</option>
+          </select>
+        </label>
+        <label class="book__phone">
+          <span>телефон</span>
+          <input type="tel" placeholder="+7" required />
+        </label>
+        <button type="submit" class="btn btn--solid btn--cream btn--big">
+          <span>забронировать сейчас</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+        </button>
+        <p class="book__sent">— проверяем календарь, перезвоним за&nbsp;5&nbsp;минут —</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ░░░ § 17 — FOOTER ░░░ -->
+  <footer class="foot">
+    <div class="foot__top">
+      <a class="foot__brand" href="#top">
+        <span><em>А Л Я</em><br/>Р У С</span>
+        <small>глэмпинг · усолье · 2026</small>
+      </a>
+      <ul class="foot__nav">
+        <li><a href="#stay">размещение</a></li>
+        <li><a href="#atmosphere">атмосфера</a></li>
+        <li><a href="#location">локация</a></li>
+        <li><a href="#voices">отзывы</a></li>
+        <li><a href="#faq">вопросы</a></li>
+        <li><a href="#book">бронирование</a></li>
+      </ul>
+      <ul class="foot__soc">
+        <li><a href="#">tg</a></li>
+        <li><a href="#">vk</a></li>
+        <li><a href="#">yt</a></li>
+        <li><a href="#">dz</a></li>
+      </ul>
+    </div>
+    <div class="foot__big" aria-hidden="true">АЛЯ&nbsp;РУС · УСОЛЬЕ</div>
+    <div class="foot__btm">
+      <span>© 2026 АЛЯ РУС · ИП Иванов И.И.</span>
+      <span>+7&nbsp;(987)&nbsp;000-00-00 · hello@alarus.ru</span>
+      <a href="#">политика конфиденциальности</a>
+    </div>
+  </footer>
+
+  <script src="glamping.js"></script>
+</body>
+</html>
